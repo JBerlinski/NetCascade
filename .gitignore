@@ -1,0 +1,31 @@
+# OSM download caches of scripts/fetch_osm_*.py are never committed
+data/cache/*
+!data/cache/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Literature downloads in progress
+*.part
+
+# NetworkX vendored into the plugin by scripts/install_plugin.py
+netcascade/vendor/

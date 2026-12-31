@@ -1,0 +1,15 @@
+[general]
+name=NetCascade
+qgisMinimumVersion=3.34
+description=Symulacja awarii w sieciach infrastruktury krytycznej (model topologiczny i pojemnościowy): budowa sieci z linii i stacji, stacje odcięte od źródła, zmiana betweenness i closeness po awarii, wykresy.
+about=Narzędzie do pracy inżynierskiej (WAT, inżynieria geoprzestrzenna): "Modelowanie awarii kaskadowych w sieciach infrastruktury krytycznej z wykorzystaniem narzędzi GIS". Sieć budowana z warstwy linii i warstwy stacji (przyciąganie końców linii do stacji, łączenie końców, klasyfikacja węzłów). Oba tryby symulacji są modelami strukturalnymi (zastępczymi), nie obliczeniami rozpływu mocy ani ruchu.
+version=2.0.0
+author=Jakub Berliński
+email=JBerlinski@users.noreply.github.com
+repository=https://github.com/JBerlinski/NetCascade
+tracker=https://github.com/JBerlinski/NetCascade/issues
+tags=network,cascade,vulnerability,critical infrastructure,graph
+category=Vector
+icon=icon.svg
+experimental=True
+hasProcessingProvider=no
